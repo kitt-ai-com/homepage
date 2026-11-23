@@ -126,6 +126,9 @@ section.portfolio { padding-bottom: 120px; }
 .v-rivas    .bg { background: linear-gradient(135deg, #1f1a1a 0%, #0a0a0a 100%); }
 .v-semi     .bg { background: linear-gradient(135deg, #1a2222 0%, #0a0a0a 100%); }
 .v-iga      .bg { background: linear-gradient(135deg, #241f1a 0%, #0a0a0a 100%); }
+.v-edu-smb     .bg { background: linear-gradient(135deg, #1f2a3a 0%, #0a0a0a 100%); }
+.v-edu-dev     .bg { background: linear-gradient(135deg, #1a2226 0%, #0a0a0a 100%); }
+.v-edu-welfare .bg { background: linear-gradient(135deg, #25202a 0%, #0a0a0a 100%); }
 
 .pf-card .meta { padding: 24px 24px 28px; }
 .pf-card .tag {
