@@ -57,8 +57,8 @@ language: "ko"
 
 ## 구독형 제품
 
-- **그로킷 (GrowKitt)** — AI 마케팅 구독 서비스. 상세페이지·SNS·릴스·광고 소재 제작과 광고 운영을 월 구독으로 제공.
-  요금제는 https://growkit.kitt.ai.kr/ 에서 확인하세요.
+- **GrowKitt** — AI 마케팅 구독 서비스. 상세페이지·SNS·릴스·광고 소재 제작과 광고 운영을 월 구독으로 제공.
+  요금제는 https://grow.kitt.ai.kr/ 에서 확인하세요.
 
 ## 다음 단계
 

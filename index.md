@@ -40,7 +40,7 @@ Kitt AI는 컨설팅 보고서만 남기고 끝내지 않습니다. 실제로 �
 
 ### 3. AI 마케팅 & 크리에이티브 (Creative)
 광고 운영, 콘텐츠 자동화, 제품 디자인부터 AI 기반 제품·모델 사진 연출까지. 마케팅 퍼널 전 구간을
-AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **그로킷(GrowKitt)**이 전담합니다.
+AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **GrowKitt**이 전담합니다.
 — 광고 운영 · AI 사진 · 콘텐츠 스튜디오 · 브랜드 디자인
 
 ### 4. AI 리터러시 & 정착 (Education)
@@ -56,7 +56,7 @@ AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **그로킷(G
 
 ## 자체 제품
 
-- **그로킷 (GrowKitt)** — AI 마케팅 구독 서비스 · https://growkit.kitt.ai.kr/
+- **GrowKitt** — AI 마케팅 구독 서비스 · https://grow.kitt.ai.kr/
 - **ECKitt** — 이카운트 주문 자동입력 · https://ec.kitt.ai.kr/
 - **RankKitt** — AEO·GEO AI 검색 노출 진단 · https://rank-kitt.vercel.app/
 - **WorkKitt** — 영업·프로젝트·문서·지출·휴가를 한곳에서 관리하는 팀 업무 OS (사내 운영 중) · https://kitt.ai.kr/products/workkitt/
