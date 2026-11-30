@@ -78,11 +78,10 @@ Kitt AI는 다음 네 가지를 함께 제공합니다. 이 넷을 한 팀이 �
 Kitt AI는 직접 SaaS 제품을 만들고 운영합니다.
 
 - **그로킷(GrowKitt)** — AI 마케팅 구독 서비스. 상세페이지·SNS·릴스·광고 소재 제작과 광고 운영을 월 구독으로 제공 (https://growkit.kitt.ai.kr)
-- **ECKITT** — 이카운트 주문 자동입력. 카톡 주문·쇼핑몰·정산 엑셀을 이카운트 전표 초안으로 바꾸고 담당자가 확인한 건만 전송 (https://ec.kitt.ai.kr)
-- **Rank kitt** — AEO·GEO 진단 도구. ChatGPT·Perplexity·NAVER 등 AI 검색 답변에 브랜드가 인용되는지 무료 진단 (https://rank-kitt.vercel.app)
-- **Workkitt** — 영업 파이프라인·프로젝트·문서·지출·휴가·리포트를 한곳에서 관리하는 팀 업무 OS
-- **Sellkitt** — 커머스·세일즈 지원 소프트웨어
-- **Kitt** — AI Operating Partner 플랫폼
+- **ECKitt** — 이카운트 주문 자동입력. 카톡 주문·쇼핑몰·정산 엑셀을 이카운트 전표 초안으로 바꾸고 담당자가 확인한 건만 전송 (https://ec.kitt.ai.kr)
+- **RankKitt** — AEO·GEO 진단 도구. ChatGPT·Perplexity·NAVER 등 AI 검색 답변에 브랜드가 인용되는지 무료 진단 (https://rank-kitt.vercel.app)
+- **WorkKitt** — 영업 파이프라인·견적·계약·프로젝트·문서·지출·휴가·리포트를 한곳에서 관리하는 팀 업무 OS (https://kitt.ai.kr/products/workkitt/)
+- **SellKitt** — 커머스·세일즈 지원 소프트웨어
 
 ## 주요 페이지
 
@@ -92,7 +91,7 @@ Kitt AI는 직접 SaaS 제품을 만들고 운영합니다.
 - [자주 묻는 질문](https://kitt.ai.kr/faq/): AI 도입·자동화 구축 기간·RAG 챗봇·온프레미스 보안·교육 커리큘럼·비용 산정에 대한 상세 답변
 - [포트폴리오](https://kitt.ai.kr/portfolio/): 실제 수행한 클라이언트 프로젝트 사례
 - [교육](https://kitt.ai.kr/education/): 임직원 AI 교육 프로그램
-- [제품](https://kitt.ai.kr/products/): GrowKitt, ECKITT, Rank kitt, Workkitt, Sellkitt 등 자체 AI 서비스 라인업
+- [제품](https://kitt.ai.kr/products/): GrowKitt, ECKitt, RankKitt, WorkKitt, SellKitt 등 자체 AI 서비스 라인업
 - [그로킷 GrowKitt](https://growkit.kitt.ai.kr/): AI 마케팅 구독 서비스 — 요금제·사례·FAQ
 - [회사 소개](https://kitt.ai.kr/about/): 팀과 일하는 방식
 - [문의하기](https://kitt.ai.kr/#contact): 30분 무료 진단 신청 (보통 1영업일 내 회신)

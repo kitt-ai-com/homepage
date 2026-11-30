@@ -57,11 +57,10 @@ AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **그로킷(G
 ## 자체 제품
 
 - **그로킷 (GrowKitt)** — AI 마케팅 구독 서비스 · https://growkit.kitt.ai.kr/
-- **ECKITT** — 이카운트 주문 자동입력 · https://ec.kitt.ai.kr/
-- **Rank kitt** — AEO·GEO AI 검색 노출 진단 · https://rank-kitt.vercel.app/
-- **Workkitt** — 영업·프로젝트·문서·지출·휴가를 한곳에서 관리하는 팀 업무 OS (사내 운영 중)
-- **Sellkitt** — AI 발주·재고·정산 자동화 서비스 · https://kitt.ai.kr/products/sellkitt/
-- **Kitt** — AI Operating Partner 플랫폼
+- **ECKitt** — 이카운트 주문 자동입력 · https://ec.kitt.ai.kr/
+- **RankKitt** — AEO·GEO AI 검색 노출 진단 · https://rank-kitt.vercel.app/
+- **WorkKitt** — 영업·프로젝트·문서·지출·휴가를 한곳에서 관리하는 팀 업무 OS (사내 운영 중) · https://kitt.ai.kr/products/workkitt/
+- **SellKitt** — AI 발주·재고·정산 자동화 서비스 · https://kitt.ai.kr/products/sellkitt/
 
 ## 수행 사례
 
