@@ -272,3 +272,6 @@ section.portfolio { padding-bottom: 120px; overflow-x: clip; }
   .cta-primary { padding: 16px 12px 16px 28px; font-size: 14px; gap: 12px; }
   .cta-primary .arrow { width: 36px; height: 36px; }
 }
+
+/* Multiple links under one product (detail + external service) */
+.product-info .links { display: flex; flex-wrap: wrap; gap: 28px; }
