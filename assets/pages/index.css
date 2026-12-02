@@ -510,13 +510,25 @@ section.hero {
   font-family: var(--mono); font-size: 11px;
   color: var(--muted);
 }
+/* Real product screenshots */
+.work-card .visual.has-shot { background: #f4f4f2; }
+.work-card .visual.has-shot .bg img {
+  width: 100%; height: 100%; display: block;
+  object-fit: cover; object-position: top center;
+}
+.work-card .visual.has-shot::after {
+  content: ""; position: absolute; inset: 0 0 auto 0; height: 34%;
+  background: linear-gradient(to bottom, rgba(10, 10, 10, 0.55), transparent);
+  pointer-events: none; z-index: 1;
+}
+.work-card .visual.has-shot .index { color: rgba(255, 255, 255, 0.9); }
+.work-card .visual.has-shot .corner { background: rgba(10, 10, 10, 0.55); }
+
 @media (max-width: 900px) {
   .work-grid { grid-template-columns: 1fr 1fr; }
-  .work-card:nth-child(3) { grid-column: 1 / -1; }
 }
 @media (max-width: 600px) {
   .work-grid { grid-template-columns: 1fr; }
-  .work-card:nth-child(3) { grid-column: auto; }
   .work-head .desc { text-align: left; }
 }
 
