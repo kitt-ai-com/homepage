@@ -65,4 +65,4 @@ language: "ko"
 - 30분 무료 진단 신청: https://kitt.ai.kr/#contact (보통 1영업일 내 회신)
 - 비용 관련 FAQ 전문: https://kitt.ai.kr/faq/#q-pricing
 - 서비스 범위: https://kitt.ai.kr/services/
-- 문의: partner@kitt.ai.kr · 02-6959-0715 (평일 09:00–18:00 KST)
+- 문의: partner@kitt.ai.kr
