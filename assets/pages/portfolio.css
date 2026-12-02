@@ -241,3 +241,14 @@ section.portfolio { padding-bottom: 120px; }
 @media (max-width: 768px) {
   .filter-btn { font-size: 12px; letter-spacing: -0.01em; }
 }
+
+/* Phones: keep the industry filters on one swipeable line. */
+@media (max-width: 600px) {
+  .filter-row {
+    flex-wrap: nowrap; overflow-x: auto;
+    margin-right: -20px; padding-right: 20px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  }
+  .filter-row::-webkit-scrollbar { display: none; }
+  .filter-btn { flex: none; }
+}
