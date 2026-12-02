@@ -73,25 +73,64 @@
   }
 
   /* ---------- FAQ accordion (no-op if absent) ---------- */
-  $$('.faq-item').forEach((item) => {
-    item.addEventListener('click', () => item.classList.toggle('open'));
+  /* FAQ accordion: every answer starts closed, only one stays open at a
+     time, and only the question row toggles (answers stay selectable). */
+  const faqItems = $$('.faq-item');
+  const setFaqOpen = (item, open) => {
+    item.classList.toggle('open', open);
+    const q = $('.faq-q', item);
+    if (q) q.setAttribute('aria-expanded', String(open));
+  };
+  faqItems.forEach((item) => {
+    const q = $('.faq-q', item);
+    if (!q) return;
+    q.setAttribute('role', 'button');
+    q.setAttribute('tabindex', '0');
+    q.setAttribute('aria-expanded', String(item.classList.contains('open')));
+    const toggle = () => {
+      const willOpen = !item.classList.contains('open');
+      faqItems.forEach((other) => { if (other !== item) setFaqOpen(other, false); });
+      setFaqOpen(item, willOpen);
+    };
+    q.addEventListener('click', toggle);
+    q.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+    });
   });
+  /* A link such as /faq/#q-pricing opens that answer (on load and when the hash changes). */
+  const openFaqFromHash = () => {
+    if (!location.hash) return;
+    const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!target || !target.classList.contains('faq-item')) return;
+    faqItems.forEach((other) => { if (other !== target) setFaqOpen(other, false); });
+    setFaqOpen(target, true);
+  };
+  openFaqFromHash();
+  window.addEventListener('hashchange', openFaqFromHash);
 
   /* ---------- Portfolio / Education filter ---------- */
-  const filterBtns  = $$('.filter-btn');
-  const filterCards = $$('.pf-card');
-  if (filterBtns.length && filterCards.length) {
+  /* Each filter row only filters the cards in its own section, so a page
+     can hold other card grids (e.g. Education's field cases) untouched. */
+  $$('.filter-row').forEach((row) => {
+    const scope       = row.closest('section') || document;
+    const filterBtns  = $$('.filter-btn', row);
+    const filterCards = $$('.pf-card', scope);
+    if (!filterBtns.length || !filterCards.length) return;
     filterBtns.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const label = btn.textContent.trim();
+        const label = btn.dataset.filter || btn.textContent.trim();
         filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
         filterCards.forEach((card) => {
-          const cat = (card.dataset.category || '').trim();
-          card.style.display = (label === 'ALL' || cat === label) ? '' : 'none';
+          const cats = (card.dataset.category || '').split('|').map((c) => c.trim());
+          const show = label === 'ALL' || cats.includes(label);
+          card.style.display = show ? '' : 'none';
+          /* Cards that move up into view after filtering may not have played
+             their scroll reveal yet; show them right away instead of blank. */
+          if (show) card.classList.add('in');
         });
       });
     });
-  }
+  });
 
   /* ---------- Mobile nav (hamburger) ---------- */
   const navToggle = $('.nav-toggle');

@@ -437,3 +437,19 @@ body.theme-dark .faq-a p { color: var(--muted-2); }
 @media (max-width: 640px) {
   .quick-menu { right: 14px; bottom: 14px; gap: 8px; }
 }
+
+/* ============================================================
+   CTA button — one size site-wide (pages keep their own colours).
+   Doubled class wins over the per-page .cta-primary rules that
+   load after this file.
+   ============================================================ */
+.cta-primary.cta-primary {
+  padding: 8px 8px 8px 28px;
+  gap: 14px;
+  font-size: 15px;
+}
+.cta-primary.cta-primary .arrow { width: 36px; height: 36px; }
+@media (max-width: 768px) {
+  .cta-primary.cta-primary { padding: 6px 6px 6px 22px; gap: 12px; font-size: 14px; }
+  .cta-primary.cta-primary .arrow { width: 32px; height: 32px; }
+}

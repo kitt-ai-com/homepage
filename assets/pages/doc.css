@@ -189,3 +189,7 @@
 @media (max-width: 768px) {
   .cta-section h2 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
 }
+
+/* Question rows are the only toggle; keep the pointer and focus ring on them. */
+.faq-page .faq-q { cursor: pointer; }
+.faq-page .faq-q:focus-visible { outline: 2px solid var(--accent); outline-offset: 6px; border-radius: 4px; }

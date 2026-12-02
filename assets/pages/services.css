@@ -16,6 +16,7 @@
   max-width: 720px; margin: 0 auto;
   line-height: 1.75;
 }
+.page-hero p + .cta-primary { margin-top: 40px; }
 
 /* ---------- SECTION HEAD ---------- */
 .sec { padding: 120px 0; }

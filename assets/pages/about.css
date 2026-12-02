@@ -42,77 +42,6 @@
   letter-spacing: 0.18em; color: var(--muted);
 }
 
-/* ---------- TEAM ---------- */
-.team-head {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  margin-bottom: 80px; flex-wrap: wrap; gap: 24px;
-}
-.team-head h2 {
-  font-size: clamp(48px, 7vw, 96px);
-  font-weight: 900; letter-spacing: -0.05em; line-height: 1;
-}
-.team-head .desc {
-  max-width: 480px;
-  font-size: clamp(15px, 1.1vw, 17px);
-  line-height: 1.7;
-  color: var(--muted); text-align: right;
-}
-.team {
-  display: flex; gap: 40px;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  -webkit-overflow-scrolling: touch;
-  padding-bottom: 20px;
-  scrollbar-width: thin;
-  scrollbar-color: #d4d4d4 transparent;
-  cursor: grab;
-}
-.team.dragging {
-  cursor: grabbing;
-  scroll-snap-type: none;
-  user-select: none;
-  scroll-behavior: auto;
-}
-.team::-webkit-scrollbar { height: 6px; }
-.team::-webkit-scrollbar-track { background: transparent; }
-.team::-webkit-scrollbar-thumb { background: #d4d4d4; border-radius: 3px; }
-.member {
-  position: relative;
-  flex: 0 0 calc((100% - 80px) / 3);
-  scroll-snap-align: start;
-}
-.member .photo {
-  width: 100%; aspect-ratio: 1 / 1.1;
-  background: #e8e8e8; border-radius: 4px;
-  overflow: hidden; margin-bottom: 24px; position: relative;
-  filter: grayscale(100%); transition: filter .4s;
-}
-.member:hover .photo { filter: grayscale(100%) brightness(1.05); }
-.member .photo img {
-  width: 100%; height: 100%;
-  display: block; object-fit: cover;
-  object-position: center top;
-}
-.member .photo .ph {
-  position: absolute; inset: 0;
-  background: linear-gradient(135deg, #3a3a3a, #1a1a1a);
-  display: grid; place-items: center;
-  color: rgba(255, 255, 255, 0.15);
-  font-size: 72px; font-weight: 300;
-}
-.member .role {
-  font-family: var(--mono); font-size: 11px;
-  letter-spacing: 0.2em; color: var(--muted);
-  margin-bottom: 12px;
-}
-.member .name { font-size: 28px; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 16px; }
-.member .bio { font-size: 14px; line-height: 1.7; color: var(--ink-2); }
-@media (max-width: 768px) {
-  .team { gap: 24px; }
-  .member { flex-basis: 82%; }
-  .team-head .desc { text-align: left; }
-}
-
 /* ---------- VALUES (dark sub-section) ---------- */
 .values { background: var(--bg-dark); color: var(--paper); }
 .values .eyebrow {
@@ -199,10 +128,6 @@
   .page-hero p { line-height: 1.7; }
 
   .manifesto blockquote { margin-bottom: 28px; }
-
-  .team-head { margin-bottom: 48px; }
-  .team-head .desc { text-align: left; }
-  .member .name { font-size: 24px; margin-bottom: 12px; }
 
   .values h2 { margin-bottom: 48px; }
   .value { padding-top: 24px; }

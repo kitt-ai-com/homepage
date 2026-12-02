@@ -1,6 +1,6 @@
 ---
 title: "Kitt AI — 비즈니스를 움직이는 Working AI"
-description: "내방역·서초 지역 기업을 위한 AI 컨설팅 및 AI 소프트웨어 전문기업 Kitt AI(킷에이아이). 기업의 AI 도입을 진단부터 실행까지 책임지는 AI Operating Partner입니다. AI 도입 컨설팅, 도메인 맞춤 AI 소프트웨어 개발, 임직원 AI 교육, AI 마케팅 자동화를 하나의 팀이 수행합니다."
+description: "AI 컨설팅 및 AI 소프트웨어 전문기업 Kitt AI(킷에이아이). 기업의 AI 도입을 진단부터 실행까지 책임지는 AI Operating Partner입니다. AI 도입 컨설팅, 도메인 맞춤 AI 소프트웨어 개발, 임직원 AI 교육, AI 마케팅 자동화를 하나의 팀이 수행합니다."
 url: "https://kitt.ai.kr/index.md"
 canonical: "https://kitt.ai.kr/"
 organization: "Kitt AI inc."
@@ -12,14 +12,14 @@ lastUpdated: "2026-08-28"
 
 > AI Operating Partner · EST. 2026 · Seoul, Korea
 > 진단부터 실행까지. Kitt는 결과를 만드는 AI 실행 파트너입니다.
-> **내방역·서초 지역 기업을 위한 AI 컨설팅 및 AI 소프트웨어 전문기업**입니다.
+> **AI 컨설팅 및 AI 소프트웨어 전문기업**입니다.
 
 이 문서는 https://kitt.ai.kr/ 홈페이지의 마크다운 표현입니다. 사이트 전체 요약과 인용 지침은
 [llms.txt](https://kitt.ai.kr/llms.txt), 전체 URL 목록은 [sitemap.xml](https://kitt.ai.kr/sitemap.xml)에 있습니다.
 
 ## 무엇을 하는 회사인가
 
-너무나 많은 기업이 그럴듯한 PPT와 실패한 프로토타입만 남긴 채 실질적인 성과를 내지 못했습니다.
+AI 도구 계정은 나눠 줬는데 일하는 방식은 그대로입니다. 어떤 업무에 AI를 붙여야 시간이 줄어드는지, 누가 만들고 누가 운영할지 정해지지 않았기 때문입니다.
 Kitt AI는 컨설팅 보고서만 남기고 끝내지 않습니다. 실제로 매일 켜서 쓰는 소프트웨어와 자동화된
 업무 프로세스를 만들어 결과로 증명합니다.
 
@@ -67,12 +67,16 @@ AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **GrowKitt**�
 - **소상공인 상생협업 AI 교육** (AI Education · 현장 교육) — 가게 홍보물 제작부터 리뷰·매출 분석까지, 소상공인이 자기 사업에 AI를 직접 써 보는 실습 교육. 중소벤처기업부·소상공인시장진흥공단 주관, 서울·성남·제주·부산·대전 5개 도시 진행
 - **반도체 기업 AI 개발 강의** (AI Education · 사내 강의) — 반도체 기업 개발 구성원 대상 사내 강의. AI 개발 도구에 요구사항을 전달하고 결과를 검토·수정해 업무에 적용하는 흐름 실습
 - **사회복지의 날 AI 상담 부스** (AI Education · 1:1 상담) — 사회복지의 날 기념 박람회 무료 상담 부스. 사업계획서·실적보고서 작성 등 행정 업무의 AI 활용법을 현장 종사자와 1:1 상담
-- **반도체 IC 기업 AX 진단** (Enterprise AX, 2025) — 팹리스 반도체 기업 대상 온프레미스 RAG 기반 AI 도입 진단 및 ROI 우선순위 설계
-- **하모아 콘텐츠 스튜디오** (AI Marketing, 2025) — 식품 이커머스 브랜드의 마케팅 자동화 및 AI 콘텐츠 생산 파이프라인 구축
-- **에어로웨이 광고 자동화** (AI Creative, 2025) — 프리미엄 천장형 팬 브랜드의 Meta 광고 크리에이티브 자동화 및 운영
-- **이가네돈까스 AI 사진** (AI Creative, 2025) — 제품 50종 5각도 AI 백그라운드 연출 사진 제작
-- **리바스인테리어 성과 인텔리전스** (AI Marketing, 2025) — 광고 운영 및 성과 지표 통합 대시보드
-- **Cold Email Marketing** (Growth AI, 2025) — 콜드 이메일 전용 잠재 고객 수집 서비스 구축
+- **리바스인테리어** (Build, 2026) — 홈페이지 제작, 네이버 블로그 연동 시공사례 발행 자동화, Meta 광고 운영 · https://www.xn--oy2ba16p9vkb5dp7ch2z.com/
+- **이가돈까스** (Marketing, 2026) — 제품 촬영, 제품 50종 5각도 AI 연출 사진, 자사몰 제작, Meta 광고 운영
+- **기순도전통장** (Marketing, 2026) — 자사몰·상세페이지 제작, 기순도데이 이벤트, Meta 광고 운영. ROAS 1,153%
+- **씨앤씨코리아** (Marketing, 2026) — 광고 운영, 이벤트, 주문 처리 ERP 자동화. ROAS 630%
+- **독점마켓** (Marketing, 2026) — 수산물 자사몰·상세페이지·특가 배너 제작, Meta 광고 운영. ROAS 350%
+- **볼트문** (Marketing, 2026) — 조명 브랜드 자사몰·상세페이지 제작, Meta 광고 운영. ROAS 300%
+- **청담마켓** (Marketing, 2026) — 선물세트 상세페이지, 자사몰, 이미지 광고·Meta 광고 운영
+- **짚불연구소** (Marketing, 2026) — 초벌 짚불구이 브랜드 자사몰·상세페이지 제작, Meta 광고 운영
+- **선미식품** (Marketing, 2026) — 30년 전통 국·탕류 브랜드 자사몰·상세페이지 제작, Meta 광고 운영
+- **Cold Email Marketing** (Build, 2025) — 콜드 이메일 전용 잠재 고객 이메일 수집 서비스 구축
 
 ## 비용
 
@@ -95,7 +99,6 @@ AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **GrowKitt**�
 
 ## 주제별 안내 (서비스)
 
-- [서초 AI 회사 · 내방역 AI 회사](https://kitt.ai.kr/services/#seocho-ai) — 서초구 소재, 현장 방문 진단 가능
 - [기업 AI 컨설팅 (AX 진단)](https://kitt.ai.kr/services/#ai-consulting)
 - [AI 자동화 구축](https://kitt.ai.kr/services/#ai-automation) — 단일 워크플로우 2~4주
 - [RAG 챗봇 구축](https://kitt.ai.kr/services/#rag-chatbot) — 온프레미스 / VPC 내부 구축 가능
