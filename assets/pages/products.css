@@ -275,3 +275,8 @@ section.portfolio { padding-bottom: 120px; overflow-x: clip; }
 
 /* Multiple links under one product (detail + external service) */
 .product-info .links { display: flex; flex-wrap: wrap; gap: 28px; }
+
+/* Section right under the page hero: the hero's own bottom margin is enough. */
+.page-hero + section { padding-top: 0; }
+.page-hero { margin-bottom: 64px; }
+@media (max-width: 768px) { .page-hero { margin-bottom: 40px; } }

@@ -252,3 +252,8 @@ section.portfolio { padding-bottom: 120px; }
   .filter-row::-webkit-scrollbar { display: none; }
   .filter-btn { flex: none; }
 }
+
+/* Section right under the page hero: the hero's own bottom margin is enough. */
+.page-hero + section { padding-top: 0; }
+.page-hero { margin-bottom: 64px; }
+@media (max-width: 768px) { .page-hero { margin-bottom: 40px; } }
