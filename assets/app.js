@@ -61,6 +61,16 @@
   /* ---------- Reveal on scroll ---------- */
   const reveals = $$('.reveal');
   if (reveals.length) {
+    /* Cards already on screen at load play in one after another, right after
+       the page hero and filters, instead of waiting for a scroll. */
+    const intro = $$('.pf-card.reveal, .prog-row.reveal')
+      .filter((el) => el.getBoundingClientRect().top < innerHeight);
+    intro.forEach((el, i) => {
+      el.style.transition = 'opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1)';
+      el.style.transitionDelay = (0.85 + i * 0.12) + 's';
+      requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('in')));
+      setTimeout(() => { el.style.transition = ''; el.style.transitionDelay = ''; }, (0.85 + i * 0.12 + 0.8) * 1000);
+    });
     const io = new IntersectionObserver((entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) {
@@ -68,8 +78,8 @@
           io.unobserve(e.target);
         }
       });
-    }, { threshold: 0.12 });
-    reveals.forEach((el) => io.observe(el));
+    }, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
+    reveals.forEach((el) => { if (!intro.includes(el)) io.observe(el); });
   }
 
   /* ---------- FAQ accordion (no-op if absent) ---------- */
