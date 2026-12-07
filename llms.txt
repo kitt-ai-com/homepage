@@ -80,7 +80,7 @@ Kitt AI는 다음 네 가지를 함께 제공합니다. 이 넷을 한 팀이 �
 Kitt AI는 직접 SaaS 제품을 만들고 운영합니다.
 
 - **GrowKitt** — AI 마케팅 구독 서비스. 상세페이지·SNS·릴스·광고 소재 제작과 광고 운영을 월 구독으로 제공 (https://grow.kitt.ai.kr)
-- **ECKitt** — 이카운트 주문 자동입력. 카톡 주문·쇼핑몰·정산 엑셀을 이카운트 전표 초안으로 바꾸고 담당자가 확인한 건만 전송 (https://ec.kitt.ai.kr)
+- **ECKitt** — 이카운트(ECOUNT) AI 업무 자동화. 카톡·쇼핑몰 주문의 주문·판매 전표 입력(중복 조회·저장 후 재조회), 매출 조회·집계·Excel 보고서, 미수금·입금 대사, 재고 부족·출고 준비를 AI가 처리. 불확실하면 저장하지 않고 멈춤 (https://kitt.ai.kr/products/eckitt/)
 - **RankKitt** — AEO·GEO 진단 도구. ChatGPT·Perplexity·NAVER 등 AI 검색 답변에 브랜드가 인용되는지 무료 진단 (https://rank-kitt.vercel.app)
 - **WorkKitt** — 영업 파이프라인·견적·계약·프로젝트·문서·지출·휴가·리포트를 한곳에서 관리하는 팀 업무 OS (https://kitt.ai.kr/products/workkitt/)
 - **SellKitt** — 커머스·세일즈 지원 소프트웨어

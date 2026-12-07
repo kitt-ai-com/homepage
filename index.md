@@ -57,7 +57,7 @@ AI로 가속합니다. 이 영역은 AI 마케팅 구독 서비스 **GrowKitt**�
 ## 자체 제품
 
 - **GrowKitt** — AI 마케팅 구독 서비스 · https://grow.kitt.ai.kr/
-- **ECKitt** — 이카운트 주문 자동입력 · https://ec.kitt.ai.kr/
+- **ECKitt** — 이카운트(ECOUNT) AI 업무 자동화. 카톡·쇼핑몰 주문의 주문·판매 전표 입력(중복 조회·저장 후 재조회), 매출 조회·집계·Excel 보고서, 미수금·입금 대사, 재고 부족·출고 준비를 AI가 처리. 불확실하면 저장하지 않고 멈춤 (https://kitt.ai.kr/products/eckitt/)
 - **RankKitt** — AEO·GEO AI 검색 노출 진단 · https://rank-kitt.vercel.app/
 - **WorkKitt** — 영업·프로젝트·문서·지출·휴가를 한곳에서 관리하는 팀 업무 OS (사내 운영 중) · https://kitt.ai.kr/products/workkitt/
 - **SellKitt** — AI 발주·재고·정산 자동화 서비스 · https://kitt.ai.kr/products/sellkitt/
