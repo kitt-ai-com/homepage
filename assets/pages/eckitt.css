@@ -496,3 +496,13 @@
   .ek-try-meta { grid-template-columns: 1fr 1fr; }
   .ek-try-meta div:first-child { grid-column: 1 / -1; }
 }
+
+/* hero: everything ECKitt does, not just order entry */
+.ek-jobs { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; margin: -14px 0 32px; max-width: 560px; }
+.ek-jobs li { font-size: 14px; font-weight: 600; color: var(--ink); }
+.ek-jobs li::before { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); margin-right: 8px; vertical-align: middle; }
+.ek-hero-copy > :nth-child(6) { animation-delay: .6s; }
+
+/* diagnosis: form sits level with the heading block, not the eyebrow */
+.ek-cta-grid { align-items: center; }
+@media (max-width: 1100px) { .ek-cta-grid { align-items: start; } }
