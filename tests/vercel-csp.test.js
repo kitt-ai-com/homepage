@@ -57,3 +57,15 @@ test("the CSP lets every page script reach the APIs it calls", async () => {
   assert.ok(apiOrigins.size > 0, "expected at least one API origin (the contact form)");
   assert.deepEqual([...apiOrigins].filter((origin) => !connectSources.has(origin)), []);
 });
+
+test("browsers revalidate HTML so a deploy shows up on the next visit", async () => {
+  const vercelConfig = JSON.parse(await readFile(projectFile("vercel.json"), "utf8"));
+  const cacheOf = (source) =>
+    vercelConfig.headers
+      .find((h) => h.source === source)
+      .headers.find(({ key }) => key.toLowerCase() === "cache-control").value;
+
+  assert.match(cacheOf("/(.*)"), /max-age=0, must-revalidate/);
+  // versioned assets (?v=…) stay cached for a year
+  assert.match(cacheOf("/assets/(.*)"), /max-age=31536000, immutable/);
+});
