@@ -434,8 +434,27 @@ body.theme-dark .faq-a p { color: var(--muted-2); }
 .qm-top .qm-icon { background: var(--paper); color: var(--ink); border: 1px solid var(--line); }
 .qm-top.show { opacity: 1; transform: translateY(0); pointer-events: auto; }
 
+.qm-toggle { display: none; }
 @media (max-width: 640px) {
   .quick-menu { right: 14px; bottom: 14px; gap: 8px; }
+  /* One button on phones; contact + kakao open above it with labels. */
+  .qm-toggle { display: flex; }
+  .qm-toggle .qm-icon { background: var(--accent); color: #fff; }
+  .qm-toggle .qm-i-close, .quick-menu.is-open .qm-toggle .qm-i-open { display: none; }
+  .quick-menu.is-open .qm-toggle .qm-i-close { display: block; }
+  .qm-top { display: none; }
+  .qm-contact, .qm-kakao {
+    width: auto; height: 44px; gap: 10px; padding: 0 6px 0 16px; border-radius: 999px;
+    background: var(--paper); color: var(--ink); box-shadow: 0 6px 20px rgba(0,0,0,.16);
+    font-size: 14px; font-weight: 600;
+    opacity: 0; transform: translateY(10px); pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+  }
+  .qm-contact .qm-icon, .qm-kakao .qm-icon { width: 34px; height: 34px; box-shadow: none; order: 2; }
+  .qm-contact .qm-icon svg, .qm-kakao .qm-icon svg { width: 16px; height: 16px; }
+  .qm-contact .qm-label, .qm-kakao .qm-label { display: inline; }
+  .quick-menu.is-open .qm-contact, .quick-menu.is-open .qm-kakao { opacity: 1; transform: none; pointer-events: auto; }
+  .qm-btn:hover { transform: none; }
 }
 
 /* ============================================================
@@ -474,4 +493,48 @@ footer .foot-col a::before, footer .legal-links a::before {
 @media (max-width: 768px) {
   body .hero-trust, body .hero-trust span { font-size: 11px; }
   body .proof-quote .tag, body .pc .deliv { font-size: 11px; letter-spacing: 0.06em; }
+}
+
+/* ============================================================
+   Mobile readability pass (2026-12-30)
+   Small mono labels read at 10–11px on phones → 12px.
+   Listed by context so big numbers that share a class stay as they are.
+   ============================================================ */
+@media (max-width: 768px) {
+  body .hero-meta-top span,
+  body .eyebrow, body .pd-eyebrow, body .wk-label, body .ek-label, body .wk-mono, body .ek-mono,
+  body .nf-label, body .count, body .topic-k, body .prog-cat, body .ek-proc-n,
+  body .work-card .tag, body .work-card .index, body .work-card .foot span,
+  body .product-visual .index, body .product-info .tag, body .product-info .features span,
+  body .cat-card .tag, body .sec-head .tag, body .head .tag, body .head .num, body .proof-quote .tag,
+  body .pc .stage, body .pc .deliv, body .eng .kind, body .step .num, body .value .num,
+  body .fact .label, body .contact-info .label, body .doc-toc .label, body .price-vars .label,
+  body .chips span, body .features span, body .price-chips span, body .pd-pills span, body .scope span,
+  body .crumb, body .crumb a, body .crumb span, body .pf-card .foot .more, body .view-all,
+  body footer .foot-col .label, body footer .copy, body footer .biz, body footer .legal-links a,
+  body .nf-grid .k,
+  body .meta .tag, body .visual .index, body .foot .copy, body .foot .biz, body .hero-trust, body .hero-trust span,
+  body .pd-plan-badge, body .updated, body .pf-card .foot span, body .pd-highlight-stat span, body .pd-plan-quota .q-sub {
+    font-size: 12px !important;
+  }
+}
+
+/* Bigger invisible hit areas for small links/buttons on touch screens. */
+.pd-crumb a, .crumb a, .wk-cta-contact a, .ek-cta-contact a, .lead a,
+.wk-ghost, .ek-ghost, .product-info .link, .links .link, .price-link, a.logo,
+.short-filters button, .filter-btn, .video-brand, .video-heading a, .series-title a {
+  position: relative;
+}
+.pd-crumb a::before, .crumb a::before, .wk-cta-contact a::before, .ek-cta-contact a::before, .lead a::before,
+.product-info .link::before, .links .link::before, .price-link::before, a.logo::before,
+.video-brand::before, .video-heading a::before, .series-title a::before {
+  content: ""; position: absolute; inset: -12px -8px;
+}
+.wk-ghost::before, .ek-ghost::before { content: ""; position: absolute; inset: -9px -6px; }
+.short-filters button::before, .filter-btn::before { content: ""; position: absolute; inset: -7px 0; }
+@media (max-width: 768px) {
+  /* keep the hero eyebrow on one line at 12px */
+  body .hero-meta-top { letter-spacing: .05em; justify-content: center; gap: 8px; }
+  body .hero-meta-top span { white-space: nowrap; }
+  body .hero-meta-top .sep { width: 14px; }
 }

@@ -230,11 +230,25 @@
         <span class="qm-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.87 5.37 4.68 6.79-.2.75-.73 2.73-.84 3.15-.13.52.19.51.4.37.16-.11 2.6-1.77 3.66-2.49.68.1 1.38.15 2.1.15 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg></span>
         <span class="qm-label">카톡문의</span>
       </a>
+      <button type="button" class="qm-btn qm-toggle" aria-label="문의 메뉴 열기" aria-expanded="false">
+        <span class="qm-icon"><svg class="qm-i-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg><svg class="qm-i-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      </button>
       <button type="button" class="qm-btn qm-top" aria-label="맨 위로 이동">
         <span class="qm-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span>
       </button>
     `;
     document.body.appendChild(menu);
+
+    // Phones: contact + kakao fold behind one button so they don't cover the text.
+    const toggle = $('.qm-toggle', menu);
+    const setOpen = (open) => {
+      menu.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? '문의 메뉴 닫기' : '문의 메뉴 열기');
+    };
+    toggle.addEventListener('click', (e) => { e.stopPropagation(); setOpen(!menu.classList.contains('is-open')); });
+    document.addEventListener('click', (e) => { if (!menu.contains(e.target)) setOpen(false); });
+    $$('.qm-contact, .qm-kakao', menu).forEach((a) => a.addEventListener('click', () => setOpen(false)));
 
     const topBtn = $('.qm-top', menu);
     topBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));

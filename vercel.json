@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/edu",
+      "destination": "/education/",
+      "permanent": true
+    },
+    {
+      "source": "/edu/:path*",
+      "destination": "/education/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

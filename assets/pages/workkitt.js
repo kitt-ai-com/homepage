@@ -245,7 +245,7 @@
         if (res.ok) {
           // Meta Pixel Lead — only after the server accepted it; no personal data in params.
           if (typeof window.fbq === 'function') {
-            window.fbq('track', 'Lead', { content_name: 'WorkKitt 도입 상담', content_category: data.inquiryType, source_url: location.pathname });
+            window.fbq('track', 'Lead', { content_name: form.getAttribute('data-lead') || 'WorkKitt 도입 상담', content_category: data.inquiryType, source_url: location.pathname });
           }
           form.reset();
           say('상담 신청이 접수되었습니다. 빠르게 연락드리겠습니다.', 'success');
