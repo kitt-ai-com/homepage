@@ -340,7 +340,7 @@
 </noscript>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230a0a0a'/%3E%3Ctext x='50' y='68' font-family='Inter,sans-serif' font-size='64' font-weight='900' text-anchor='middle' fill='%23f48d65'%3EK%3C/text%3E%3C/svg%3E" />
 <link rel="stylesheet" href="/assets/styles.css?v=20261202b" />
-<link rel="stylesheet" href="/assets/pages/portfolio.css?v=20261202g" />
+<link rel="stylesheet" href="/assets/pages/portfolio.css?v=20261230a" />
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GK8EFQ3XGF"></script>
 <script>
@@ -404,10 +404,10 @@ src="https://www.facebook.com/tr?id=28083316991264807&ev=PageView&noscript=1"
 
 <section class="page-hero">
   <div class="wrap">
-    <div class="count">SELECTED WORK · 12 PROJECTS</div>
+    <div class="count">SELECTED WORK · 12 PROJECTS · 27 VIDEOS</div>
     <div class="row">
       <h1>Portfolio<span class="light">.</span></h1>
-      <p class="desc">자사몰·홈페이지 제작부터 상세페이지, 광고 운영, 업무 자동화까지. Kitt가 클라이언트와 함께 만든 결과물을 한 자리에서 확인하세요.</p>
+      <p class="desc">자사몰·홈페이지 제작부터 상세페이지, 영상 제작, 광고 운영, 업무 자동화까지. Kitt가 클라이언트와 함께 만든 결과물을 한 자리에서 확인하세요.</p>
     </div>
     <a href="/#contact" class="cta-primary magnetic" data-cursor="hover">
       무료 상담하기
@@ -420,8 +420,9 @@ src="https://www.facebook.com/tr?id=28083316991264807&ev=PageView&noscript=1"
 
 <section class="portfolio">
   <div class="wrap">
-    <div class="filter-row">
+    <div class="filter-row" id="portfolio-video" role="group" aria-label="포트폴리오 분류">
       <button class="filter-btn active" data-filter="ALL" data-cursor="hover">전체</button>
+      <button class="filter-btn" data-filter="영상" data-cursor="hover">영상</button>
       <button class="filter-btn" data-filter="패션·신발" data-cursor="hover">패션·신발</button>
       <button class="filter-btn" data-filter="식품" data-cursor="hover">식품</button>
       <button class="filter-btn" data-filter="리빙·인테리어" data-cursor="hover">리빙·인테리어</button>
@@ -610,6 +611,223 @@ src="https://www.facebook.com/tr?id=28083316991264807&ev=PageView&noscript=1"
       </div>
 
     </div>
+    <div class="video-gallery">
+      <div class="video-heading">
+        <h2>브랜드 쇼츠</h2>
+        <span role="status" id="short-count">19편</span>
+      </div>
+      <div class="short-filters" role="group" aria-label="쇼츠 분류">
+        <button data-genre="all" aria-pressed="true">전체</button>
+        <button data-genre="meat" aria-pressed="false">육류·외식</button>
+        <button data-genre="seafood" aria-pressed="false">수산물</button>
+        <button data-genre="beauty" aria-pressed="false">뷰티</button>
+        <button data-genre="packaging" aria-pressed="false">포장·패키징</button>
+        <button data-genre="showreel" aria-pressed="false">쇼릴</button>
+      </div>
+      <ul class="video-grid" id="shorts">
+        <li data-genre="beauty">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/lip-color.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="로***** 한 가지 레드, 여러 장면 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/lip-color.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>한 가지 레드, 여러 장면</strong>
+          </a>
+          <span class="video-brand">로*****</span>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-7.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 레트로 TV 속 짚불 초벌 막창 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-7.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>레트로 TV 속 짚불 초벌 막창</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="beauty">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/skincare-cream.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="결***** 한 손에 담은 스킨케어 루틴 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/skincare-cream.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>한 손에 담은 스킨케어 루틴</strong>
+          </a>
+          <span class="video-brand">결*****</span>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/makchang-photo.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="불***** 막창 사진 한 장이 쇼츠로 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/makchang-photo.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>막창 사진 한 장이 쇼츠로</strong>
+          </a>
+          <span class="video-brand">불*****</span>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/cutlet-photo.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="바***** 사진에서 시작한 치즈돈까스 광고 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/cutlet-photo.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>사진에서 시작한 치즈돈까스 광고</strong>
+          </a>
+          <span class="video-brand">바*****</span>
+        </li>
+        <li data-genre="showreel">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/growkitt-reel.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="그로킷 · 자체 제작 그로킷 영상 제작 쇼릴 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/growkitt-reel.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>그로킷 영상 제작 쇼릴</strong>
+          </a>
+          <span class="video-brand">그로킷 · 자체 제작</span>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-1.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 연말 고기 파티 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-1.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>연말 고기 파티</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/iga-2.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="이**** 치즈돈까스 한입 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/iga-2.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>치즈돈까스 한입</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/igadonkatsu" target="_blank" rel="noopener">이**** ↗</a>
+        </li>
+        <li data-genre="seafood">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/watguna-2.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="독*** 홍게 다리 속살 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/watguna-2.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>홍게 다리 속살</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/fisheries" target="_blank" rel="noopener">독*** ↗</a>
+        </li>
+        <li data-genre="packaging">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/cnc-1.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="씨***** 연말 선물세트 포장 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/cnc-1.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>연말 선물세트 포장</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/packaging" target="_blank" rel="noopener">씨***** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-8.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 레트로 TV 속 간편 짚불구이 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-8.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>레트로 TV 속 간편 짚불구이</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-5.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 집에서 즐기는 캠핑장 구이 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-5.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>집에서 즐기는 캠핑장 구이</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-6.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 짚불 향 가득한 초벌 통삼겹 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-6.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>짚불 향 가득한 초벌 통삼겹</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-2.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 불판 위 짚불구이 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-2.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>불판 위 짚불구이</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-3.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 짚불로 초벌하는 순간 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-3.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>짚불로 초벌하는 순간</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-4.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="짚**** 노릇하게 구운 고기 한 점 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/jipbul-4.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>노릇하게 구운 고기 한 점</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/jipbul" target="_blank" rel="noopener">짚**** ↗</a>
+        </li>
+        <li data-genre="meat">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/iga-1.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="이**** 겉은 바삭, 속은 촉촉한 돈까스 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/iga-1.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>겉은 바삭, 속은 촉촉한 돈까스</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/igadonkatsu" target="_blank" rel="noopener">이**** ↗</a>
+        </li>
+        <li data-genre="seafood">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/watguna-3.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="독*** 독도 홍게 광고 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/watguna-3.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>독도 홍게 광고</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/fisheries" target="_blank" rel="noopener">독*** ↗</a>
+        </li>
+        <li data-genre="seafood">
+          <a class="video-preview" href="https://grow.kitt.ai.kr/portfolio/shorts/watguna-1.mp4" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="독*** 산타 모자를 쓴 고양이와 홍게 재생" data-cursor="hover">
+            <span><img src="https://grow.kitt.ai.kr/portfolio/shorts/watguna-1.webp" alt="" loading="lazy" decoding="async" /></span>
+            <strong>산타 모자를 쓴 고양이와 홍게</strong>
+          </a>
+          <a class="video-brand" href="https://grow.kitt.ai.kr/portfolio/fisheries" target="_blank" rel="noopener">독*** ↗</a>
+        </li>
+      </ul>
+
+      <div class="video-heading">
+        <h2>킷스튜디오 오리지널</h2>
+        <a href="https://www.youtube.com/@Kitt_Studio" target="_blank" rel="noopener">유튜브 ↗</a>
+      </div>
+      <h3 class="series-title"><a href="https://www.youtube.com/playlist?list=PLPmWwP8SDbLE" target="_blank" rel="noopener">잔상 ↗</a></h3>
+      <ul class="video-grid landscape">
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=oMRBJuKvZaA" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="잔상 EP.3 The Double Agent 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/oMRBJuKvZaA/mqdefault.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.3 The Double Agent</strong>
+          </a>
+        </li>
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=GXMoMaj043w" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="잔상 EP.2 The Escape 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/GXMoMaj043w/mqdefault.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.2 The Escape</strong>
+          </a>
+        </li>
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=IQx1G0aofWI" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="잔상 EP.1 The First Encounter 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/IQx1G0aofWI/mqdefault.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.1 The First Encounter</strong>
+          </a>
+        </li>
+      </ul>
+      <h3 class="series-title"><a href="https://www.youtube.com/playlist?list=PLXGip9kajv4c" target="_blank" rel="noopener">지구템 사용설명서 ↗</a></h3>
+      <ul class="video-grid portrait">
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=7tmJZdkAURs" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="지구템 사용설명서 EP.04 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/7tmJZdkAURs/frame0.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.04</strong>
+          </a>
+        </li>
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=WbflniKCSxU" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="지구템 사용설명서 EP.03 Neck Pillow 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/WbflniKCSxU/frame0.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.03 Neck Pillow</strong>
+          </a>
+        </li>
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=pz7e_HiQAow" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="지구템 사용설명서 EP.02 뽁뽁이 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/pz7e_HiQAow/frame0.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.02 뽁뽁이</strong>
+          </a>
+        </li>
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=AFINiPUOesQ" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="지구템 사용설명서 EP.01 Umbrella 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/AFINiPUOesQ/frame0.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>EP.01 Umbrella</strong>
+          </a>
+        </li>
+        <li>
+          <a class="video-preview" href="https://www.youtube.com/watch?v=n6PItkeXVFU" target="_blank" rel="noopener" aria-haspopup="dialog" aria-label="지구템 사용설명서 Christmas on Another Planet 🎄 | Earth Goods Special 재생" data-cursor="hover">
+            <span><img src="https://i.ytimg.com/vi/n6PItkeXVFU/frame0.jpg" alt="" loading="lazy" decoding="async" /></span>
+            <strong>Christmas on Another Planet 🎄 | Earth Goods Special</strong>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <dialog class="video-dialog" aria-labelledby="video-title">
+      <header>
+        <h3 id="video-title"></h3>
+        <button type="button" autofocus>닫기 ✕</button>
+      </header>
+      <div class="video-player"></div>
+      <a class="video-source" target="_blank" rel="noopener"></a>
+    </dialog>
   </div>
 </section>
 
@@ -675,6 +893,7 @@ src="https://www.facebook.com/tr?id=28083316991264807&ev=PageView&noscript=1"
 </footer>
 <script src="/assets/app.js?v=20261202f" defer></script>
 
+<script src="/assets/pages/portfolio-video.js?v=20261230a" defer></script>
 <script src="/assets/meta-events.js" defer></script>
 </body>
 </html>

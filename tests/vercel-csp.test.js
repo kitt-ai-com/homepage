@@ -69,3 +69,28 @@ test("browsers revalidate HTML so a deploy shows up on the next visit", async ()
   // versioned assets (?v=…) stay cached for a year
   assert.match(cacheOf("/assets/(.*)"), /max-age=31536000, immutable/);
 });
+
+test("portfolio video previews, short films and embeds are allowed by the CSP", async () => {
+  const [config, page, player] = await Promise.all([
+    readFile(projectFile("vercel.json"), "utf8").then(JSON.parse),
+    readFile(projectFile("portfolio/index.html"), "utf8"),
+    readFile(projectFile("assets/pages/portfolio-video.js"), "utf8"),
+  ]);
+  const policy = config.headers.find(({ source }) => source === "/(.*)")
+    .headers.find(({ key }) => key === "Content-Security-Policy").value;
+  const previews = [...page.matchAll(/class="video-preview" href="([^"]+)"[^>]*>\s*<span><img src="([^"]+)"/g)];
+  const films = previews.map(([, href]) => href).filter((url) => url.endsWith(".mp4"));
+  assert.equal(previews.length, Number(page.match(/(\d+) VIDEOS/)[1]));
+  assert.equal(films.length, Number(page.match(/id="short-count">(\d+)편/)[1]));
+  const resources = {
+    "img-src": previews.map(([, , poster]) => poster),
+    "media-src": films,
+    "frame-src": [player.match(/https:[^'"]+\/embed\//)[0]],
+  };
+  for (const [directive, urls] of Object.entries(resources)) {
+    const allowed = policy.split("; ").find((entry) => entry.startsWith(directive + " ")).split(" ").slice(1);
+    for (const url of urls) {
+      assert.ok(allowed.some((prefix) => url.startsWith(prefix)), directive + " blocks " + url);
+    }
+  }
+});

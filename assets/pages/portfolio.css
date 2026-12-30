@@ -195,6 +195,7 @@ section.portfolio { padding-bottom: 120px; }
   .page-hero .row { flex-direction: column; align-items: flex-start; gap: 20px; }
   .page-hero h1 { font-size: clamp(48px, 14vw, 80px); }
   .page-hero .desc { max-width: 100%; }
+  .page-hero .count { font-size: clamp(10px, 3vw, 12px); letter-spacing: .05em; }
 
   section.portfolio { padding-bottom: 80px; }
 
@@ -257,3 +258,92 @@ section.portfolio { padding-bottom: 120px; }
 .page-hero + section { padding-top: 0; }
 .page-hero { margin-bottom: 64px; }
 @media (max-width: 768px) { .page-hero { margin-bottom: 40px; } }
+
+/* Video portfolio */
+#portfolio-video { scroll-margin-top: 104px; }
+.video-gallery:not(.video-only) {
+  margin-top: 80px; padding-top: 56px; border-top: 1px solid var(--line-dark);
+}
+.video-heading {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+}
+.video-heading h2 { font-size: clamp(24px, 3vw, 36px); letter-spacing: -.04em; }
+.video-heading :is(a, span), .video-brand, .video-source {
+  color: var(--muted-2); font-size: 14px;
+}
+.short-filters {
+  display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0 24px;
+}
+.short-filters button {
+  padding: 6px 0; border-bottom: 2px solid transparent;
+  color: var(--muted); font-weight: 600; font-size: 14px;
+}
+.short-filters button[aria-pressed="true"] { color: var(--paper); border-color: var(--accent); }
+.video-grid {
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 32px 20px; list-style: none;
+}
+.video-grid.landscape { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.video-preview, .video-preview strong { display: block; }
+.video-preview strong { font-size: 17px; letter-spacing: -.025em; line-height: 1.4; }
+.video-preview span {
+  display: grid; place-items: center; position: relative; background: var(--ink-2);
+  aspect-ratio: 9/16; border-radius: 16px; overflow: hidden; margin-bottom: 12px;
+}
+.landscape .video-preview span { aspect-ratio: 16/9; }
+.video-preview img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  transition: transform .4s;
+}
+.video-preview span::before, .video-preview span::after {
+  content: ''; position: absolute; z-index: 1;
+}
+.video-preview span::before {
+  width: 48px; height: 48px; border: 1px solid #ffffff85; border-radius: 50%;
+  background: #0007; backdrop-filter: blur(6px);
+}
+.video-preview span::after {
+  border: 8px solid transparent; border-left: 13px solid white; border-right: 0;
+  margin-left: 3px;
+}
+.video-gallery a:hover, .short-filters button:hover { color: var(--accent); }
+.video-preview:hover img { transform: scale(1.04); }
+.video-brand { display: inline-block; margin-top: 4px; color: var(--muted); }
+#shorts + .video-heading { margin-top: 72px; }
+.series-title { margin: 32px 0 16px; font-size: 20px; }
+
+html:has(.video-dialog[open]) { overflow: hidden; }
+.video-dialog {
+  margin: auto; border: 0; border-radius: 16px; color: white; background: #141414;
+  width: min(92vw, 440px, (100dvh - 140px) * 9 / 16); min-width: min(92vw, 260px);
+  max-height: 96dvh; cursor: auto;
+}
+.video-dialog.landscape { width: min(92vw, 960px, (100dvh - 140px) * 16 / 9); }
+.video-dialog::backdrop { background: #000d; backdrop-filter: blur(6px); }
+.video-dialog header {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 16px;
+}
+.video-dialog h3 { font-size: 16px; line-height: 1.3; }
+.video-dialog button { color: white; flex: none; font-size: 14px; padding: 10px 0; cursor: pointer; }
+.video-player > * {
+  display: block; width: 100%; aspect-ratio: 9/16; border: 0; background: black;
+}
+.landscape .video-player > * { aspect-ratio: 16/9; }
+@media (max-height: 600px) {
+  .video-player > * { max-height: calc(100dvh - 140px); }
+}
+.video-source { display: block; padding: 12px 16px; text-align: right; }
+@media (max-width: 1000px) {
+  .video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 650px) {
+  .video-gallery:not(.video-only) { margin-top: 48px; padding-top: 32px; }
+  .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+  .video-grid.landscape { grid-template-columns: 1fr; }
+  .video-preview strong { font-size: 15px; }
+  .video-preview span { border-radius: 12px; }
+  .short-filters { gap: 6px 14px; }
+  .short-filters button, .video-brand { font-size: 13px; }
+  .video-heading a { font-size: 12px; }
+}
