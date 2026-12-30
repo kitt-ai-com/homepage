@@ -144,3 +144,28 @@
   .fact { padding: 28px 18px; }
   .fact .val { font-size: 24px; }
 }
+
+/* ---------- PRODUCTS WE BUILD AND USE (2026-12-30) ---------- */
+.made-head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; margin-bottom: 56px; }
+.made-head h2 { font-size: clamp(40px, 6vw, 80px); font-weight: 900; letter-spacing: -0.05em; line-height: 1; }
+.made-head p { font-size: 16px; line-height: 1.8; color: var(--ink-2); max-width: 520px; }
+.made-list { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+.made-item {
+  display: grid; grid-template-columns: 1fr auto; gap: 10px 16px; align-content: start;
+  padding: 32px 28px 36px 0; border-bottom: 1px solid var(--line);
+  transition: color .2s ease;
+}
+.made-item strong { font-size: 24px; font-weight: 800; letter-spacing: -0.03em; }
+.made-item span { grid-column: 1 / -1; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+.made-item i { grid-row: 1; grid-column: 2; align-self: center; color: var(--muted-2); transition: transform .25s ease, color .2s ease; }
+.made-item:hover i { transform: translateX(4px); color: var(--accent); }
+.made-item:hover strong { color: var(--accent); }
+@media (max-width: 900px) {
+  .made-head { grid-template-columns: 1fr; gap: 20px; margin-bottom: 36px; }
+  .made-list { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .made-list { grid-template-columns: 1fr; }
+  .made-item { padding: 24px 0 26px; }
+  .made-item strong { font-size: 21px; }
+}
