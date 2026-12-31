@@ -639,7 +639,8 @@ section.hero {
 @media (max-width: 768px) {
   section { padding: 80px 0; }
 
-  section.hero { min-height: auto; padding: 120px 0 100px; }
+  section.hero { min-height: auto; padding: 112px 0 32px; }
+  section.problem { padding-top: 64px; }
   .hero-meta-top { gap: 8px; margin-bottom: 28px; font-size: 10px; }
   .hero h1 { line-height: 1; margin-bottom: 28px; }
   .hero p { margin-bottom: 40px; }

@@ -256,4 +256,42 @@
       topBtn.classList.toggle('show', scrollY > 400);
     }, { passive: true });
   }
+
+  /* ---------- Mobile fold ----------
+     Long lists marked data-fold="N" show their first N items on phones,
+     with a button that opens the rest. Desktop always shows everything. */
+  const foldMq = matchMedia('(max-width: 640px)');
+  $$('[data-fold]').forEach((list) => {
+    const n = parseInt(list.dataset.fold, 10) || 3;
+    const items = Array.from(list.children);
+    if (items.length <= n + 1) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'fold-more';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.innerHTML = `<span>${list.dataset.foldLabel || '더 보기'}</span><em>+${items.length - n}</em>`;
+    list.insertAdjacentElement('afterend', btn);
+    let open = false;
+    const apply = () => {
+      const folded = foldMq.matches && !open;
+      items.forEach((el, i) => el.classList.toggle('fold-hidden', folded && i >= n));
+      btn.hidden = !folded;
+    };
+    const unfold = () => { open = true; btn.setAttribute('aria-expanded', 'true'); apply(); };
+    btn.addEventListener('click', () => {
+      unfold();
+      const next = items[n];
+      if (next) { const f = next.querySelector('a, button, [tabindex]') || next; f.focus({ preventScroll: true }); }
+    });
+    // A link straight to a folded item (e.g. #wk-faq-7) opens the list.
+    const openForHash = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      const t = id && document.getElementById(id);
+      if (t && list.contains(t) && !open) { unfold(); t.scrollIntoView(); }
+    };
+    addEventListener('hashchange', openForHash);
+    foldMq.addEventListener ? foldMq.addEventListener('change', apply) : foldMq.addListener(apply);
+    apply();
+    openForHash();
+  });
 })();

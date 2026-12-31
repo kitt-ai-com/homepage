@@ -538,3 +538,19 @@ footer .foot-col a::before, footer .legal-links a::before {
   body .hero-meta-top span { white-space: nowrap; }
   body .hero-meta-top .sep { width: 14px; }
 }
+
+/* ============================================================
+   Mobile fold (data-fold lists, see app.js)
+   ============================================================ */
+.fold-hidden { display: none !important; }
+.fold-more[hidden] { display: none; }
+.fold-more {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  width: 100%; min-height: 52px; margin-top: 20px; padding: 0 20px;
+  border: 1px solid currentColor; border-radius: 999px;
+  background: transparent; color: inherit;
+  font: inherit; font-size: 15px; font-weight: 600; letter-spacing: -0.01em;
+  cursor: pointer; opacity: .85;
+}
+.fold-more em { font-style: normal; font-weight: 500; opacity: .6; }
+.fold-more:active { opacity: 1; }
